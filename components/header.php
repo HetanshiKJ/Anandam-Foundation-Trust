@@ -1,9 +1,10 @@
+<link rel="stylesheet" href="./css/header.css">
+
 <header>
     <div class="logo">
-    <img src="./assets/images/logo.jpg" alt="Anandam Foundation "   imgalign="center" font-weight="bold" >
-    <span >Anandam Foundation Trust</span>
-
-</div>
+        <img src="./images/logo.jpg" alt="Anandam Foundation "   imgalign="center" font-weight="bold" >
+        <span >Anandam Foundation Trust</span>
+    </div>
     <nav>
         <a href="#about">About Us</a>
         <a href="#programs" onclick="programs">Our Programs</a>

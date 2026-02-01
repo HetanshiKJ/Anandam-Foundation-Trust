@@ -29,7 +29,7 @@ body {
 /* HERO */
 .hero {
     background: linear-gradient(rgba(155,28,91,0.7), rgba(155,28,91,0.8)),
-    url(../assets/images/women-in-market.png);
+    url(../images/women-in-market.png);
     background-size: cover;
     background-position: center;
     color: white;
@@ -153,12 +153,6 @@ body {
 }
 
 /* FOOTER */
-footer {
-    background: var(--black);
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
 
 
 /* testing */

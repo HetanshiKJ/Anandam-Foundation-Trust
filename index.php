@@ -9,6 +9,8 @@
     
 </head>
 <body>
+<!-- HEADER -->
+<?php include './components/header.php'; ?>
 
 <!-- HERO -->
 <section class="hero">
@@ -41,7 +43,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
 
         <div class="card pink-card">
             <h3>Learn</h3>
-            <img src="./assets/images/child.jpeg" >
+            <img src="./images/child.jpeg" >
             <p>
                 Organizing summer camps for children with fun learning activities, distributing books, colors, and providing healthy snacks to support overall growth.
             </p>
@@ -50,7 +52,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
         <!-- Adult Training -->
         <div class="card pink-card">
             <h3>Earn</h3>
-            <img src="./assets/images/adult.jpeg" >
+            <img src="./images/adult.jpeg" >
             <p>
                 Conducting mehendi training classes for adults to develop creative skills and create opportunities for self-employment.
             </p>
@@ -59,7 +61,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
         <!-- Women Skills -->
         <div class="card pink-card">
             <h3>Empower</h3>
-            <img src="./assets/images/women.jpeg" >
+            <img src="./images/women.jpeg" >
             <p >
                 On World Environment Day, 120 plants were distributed to women, and 10 plants were planted near our office to promote environmental awareness, responsibility, and community participation.
             </p>
@@ -134,18 +136,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
 </section>
 
 <!-- FOOTER -->
-<footer>
-    <section id="contact" class="section">
-        <h2>Contact Us</h2>
-        <p class="section-text">
-        Email:anandamfoundation2024@gmail.com <br>
-        Instagram: anandam_foundation_vadodara <br>
-        Phone: +91 9157014725 <br>
-        Address: Gujarat, India
-        </p>
-    </section>
-    <p>© 2024 Anandam Foundation. All Rights Reserved.</p>
-</footer>
+<?php include './components/footer.php'; ?>
 
 <script src="./js/index.js"></script>
 
