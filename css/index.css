@@ -1,0 +1,222 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap'); */
+@font-face {
+  font-family: Source_Serif_4;
+  src: url(../assets/font/Source_Serif_4/);
+}
+@font-face {
+  font-family: Source_Sans_3; 
+  src: url(../assets/font/Source_Sans_3/); 
+}
+:root {
+    --dark-pink: #9b1c5b;
+    --dark-pink2:#751847;
+    --light-pink: #ffeff5;
+    --button-dark: #f3cad8;
+    --black: #000;
+    --white: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Source Serif 4";
+}
+
+h1, header span, h2{
+    font-family: "Source Sans 3";
+}
+
+body {
+    background: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: var(--white);
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items:  left;
+    border-bottom: 2px solid var(--light-pink);
+}
+header span{
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: top left;
+    gap: 5px;
+    }
+
+    .logo img {
+    width: auto;
+    height: 150px;
+    }
+
+    .logo span {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--dark-pink);
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    margin-left: 22px;
+    text-decoration: none;
+    color: var(--black);
+    font-weight: 500;
+}
+
+.donate-btn {
+    color: var(--dark-pink);
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(155,28,91,0.7), rgba(155,28,91,0.8)),
+    url(../assets/images/women-in-market.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 60px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+.primary-btn {
+    background: var(--white);
+    color: var(--dark-pink);
+    padding: 12px 26px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.primary-btn:hover, #engage .primary-btn:hover{
+    background-color: var(--button-dark);
+    color: var(--dark-pink);
+}
+
+
+/* SECTIONS */
+.section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.light-bg {
+    background: var(--light-pink);
+}
+#engage{
+    padding: 100px 0px 100px 0px;
+}
+#engage .primary-btn{
+    background-color: var(--dark-pink);
+    position: relative;
+    top: 30px;
+    color: var(--white);
+}
+.section h2 {
+    color: var(--dark-pink);
+    margin-bottom: 20px;
+}
+
+.section-text {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content:center;
+    flex-wrap: wrap;
+}
+
+.pink-card {
+    background-color: #f6b1c8; /* light pink */
+    width: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.pink-card h3 {
+    color: #000;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.pink-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.pink-card p {
+   text-align: center;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* IMPACT */
+.impact {
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+    margin-top: 20px;
+}
+
+.impact h3 {
+    color: var(--dark-pink);
+    font-size: 40px;
+}
+
+/* FOOTER */
+footer {
+    background: var(--black);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* testing */
