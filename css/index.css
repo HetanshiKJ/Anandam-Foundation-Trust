@@ -23,7 +23,7 @@
     font-family: "Source Serif 4";
 }
 
-h1, header span, h2{
+.hero h1,.section h2{
     font-family: "Source Sans 3";
 }
 
@@ -31,57 +31,6 @@ body {
     background: var(--white);
     color: var(--black);
     line-height: 1.6;
-}
-
-/* HEADER */
-header {
-    background: var(--white);
-    padding: 18px 60px;
-    display: flex;
-    justify-content: space-between;
-    align-items:  left;
-    border-bottom: 2px solid var(--light-pink);
-}
-header span{
-    /* background-color: yellow; */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.logo {
-    display: flex;
-    align-items: top left;
-    gap: 5px;
-    }
-
-    .logo img {
-    width: auto;
-    height: 150px;
-    }
-
-    .logo span {
-    text-align: center;
-    font-size: 30px;
-    font-weight: bold;
-    color: var(--dark-pink);
-}
-nav{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-nav a {
-    margin-left: 22px;
-    text-decoration: none;
-    color: var(--black);
-    font-weight: 500;
-}
-
-.donate-btn {
-    color: var(--dark-pink);
-    font-weight: 600;
 }
 
 /* HERO */
