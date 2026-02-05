@@ -26,7 +26,7 @@
 
 <!-- ABOUT -->
 <section id="about" class="section">
-    <h2>About Anandam Foundation</h2>
+    <h2>About Anandam Foundation Trust</h2>
     <p class="section-text">
         Anandam Foundation Trust, established on 4 April 2023, works for the holistic development of children, youth, and women through learning and skill-based activities. We run child development programs that build creativity, confidence, values, and basic skills from an early age. For women and adults, the we offer vocational and income-generating training that promotes self-reliance, financial independence, and long-term empowerment, helping them support their families and contribute positively to society.
     </p>
@@ -44,6 +44,7 @@
 
         <div class="card pink-card">
             <h3>Learn</h3>
+            <p class="sub-heading">Child Development Activities</p>
             <img src="./images/child.jpeg" >
             <p>
                 Organizing summer camps for children with fun learning activities, distributing books, colors, and providing healthy snacks to support overall growth.
@@ -53,6 +54,7 @@
         <!-- Adult Training -->
         <div class="card pink-card">
             <h3>Earn</h3>
+            <p class="sub-heading">Adult Training Programs</p>
             <img src="./images/adult.jpeg" >
             <p>
                 Conducting mehendi training classes for adults to develop creative skills and create opportunities for self-employment.
@@ -62,6 +64,7 @@
         <!-- Women Skills -->
         <div class="card pink-card">
             <h3>Empower</h3>
+            <p class="sub-heading">Women led Activities</p>
             <img src="./images/women.jpeg" >
             <p >
                 On World Environment Day, 120 plants were distributed to women, and 10 plants were planted near our office to promote environmental awareness, responsibility, and community participation.
@@ -101,7 +104,7 @@
 
     <div class="program-grid">
 
-        <div class="program-card">Beauty Parlour & Salon Training</div>
+        <!-- <div class="program-card">Beauty Parlour & Salon Training</div>
         <div class="program-card">Tailoring & Dress Making</div>
         <div class="program-card">Fashion Designing</div>
         <div class="program-card">Embroidery & Hand Work</div>
@@ -121,7 +124,26 @@
 
         <div class="program-card">Mobile Repairing (Basic & Advanced)</div>
         <div class="program-card">AC & Refrigerator Repairing</div>
-        <div class="program-card">Home Appliance Repairing</div>
+        <div class="program-card">Home Appliance Repairing</div> -->
+
+        <div class="program-category">
+            Beauty and Styling
+        </div>
+         <div class="program-category">
+            Fashion and Design
+        </div>
+         <div class="program-category">
+            Art, Crafts and Home Skills 
+        </div>
+         <div class="program-category">
+            Computer and Digital Skills
+        </div>
+         <div class="program-category">
+            Communication and Language
+        </div>
+         <div class="program-category">
+            Technical and Repair Skills
+        </div>
 
     </div>
 </section>

@@ -7,7 +7,6 @@
     --button-dark: #f3cad8;
     --black: #000;
     --white: #fff;
-    --grey: #f7e9f2;
 }
 
 * {
@@ -108,23 +107,27 @@ body {
 .cards {
     margin: 50px 0px 50px 0px;
     display: flex;
-    gap: 50px;
+    gap: 30px;
     justify-content:center;
     flex-wrap: wrap;
 }
 .pink-card h3 {
     color: #000;
-    margin-bottom: 15px;
+    /* margin-bottom: 15px; */
     font-size: 30px;
 }
 
 .pink-card img {
     width: 20vw;
-    height: 30vh;
+    height: 35vh;
     object-fit: cover;
     border-radius: 10px;
 }
-
+.pink-card .sub-heading{
+    padding: 10px 0px 20px 0px;
+    /* font-size: 20px; */
+    font-style: italic;
+}
 .pink-card p {
     padding: 30px;
     text-align: center;
@@ -135,7 +138,7 @@ body {
 
 .card {
     padding: 20px 0px 20px 0px;
-    width: 25%;
+    width: 30%;
     border-radius: 6px;
     box-shadow: 3px 4px 12px rgba(0,0,0,0.1);
 }
@@ -151,6 +154,7 @@ body {
 .impact h3 {
     color: var(--dark-pink);
     font-size: 40px;
+    font-style: italic;
 }
 
 .divider{
@@ -158,4 +162,19 @@ body {
     height: 4px;
     background-color: var(--light-pink); 
     margin: auto;
+}
+
+/* our programs */
+.program-grid{
+    width: 70%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+    background: green;
+    margin: auto;
+}
+.program-category{
+    background: yellow;
+    background-image: url("https://media.gettyimages.com/id/1340302535/photo/beautiful-indian-woman-getting-ready-to-a-wedding-reception-at-the-beauty-parlor.webp?s=2048x2048&w=gi&k=20&c=e6Vb-UyxVXkrB55kKhw3rBY9Qt6zwuFTP7l9H3QncaU=");
+    object-fit: cover;
 }
