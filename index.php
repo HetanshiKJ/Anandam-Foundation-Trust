@@ -28,13 +28,14 @@
 <section id="about" class="section">
     <h2>About Anandam Foundation</h2>
     <p class="section-text">
-        Anandam Foundation Trust, established on 4 April 2023, is dedicated to the holistic development of children, youth, and women through meaningful learning and skill-based activities. The foundation conducts child development programs that focus on creativity, confidence building, basic skills, and early learning, helping children grow with strong values and practical knowledge from a young age.
-For adults and women, Anandam Foundation provides vocational and income-generating skill training that enables them to earn independently and become self-reliant. Through hands-on courses and practical guidance, we support women in building sustainable livelihoods, encouraging financial independence, self-confidence, and long-term empowerment. Our goal is to create opportunities that help women stand strong, support their families, and contribute positively to society.
+        Anandam Foundation Trust, established on 4 April 2023, works for the holistic development of children, youth, and women through learning and skill-based activities. We run child development programs that build creativity, confidence, values, and basic skills from an early age. For women and adults, the we offer vocational and income-generating training that promotes self-reliance, financial independence, and long-term empowerment, helping them support their families and contribute positively to society.
     </p>
 </section>
 
+<div class="divider"></div>
+
 <!-- PROGRAMS -->
-<section class="section light-bg">
+<section class="section">
     <h2>Our Work</h2>
 
     <div class="cards">
@@ -70,7 +71,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
 </section>
 
 <!-- IMPACT -->
-<section id="reach" class="section">
+<section id="reach" class="section light-bg">
     <h2>Our Reach & Outcomes</h2>
 
     <div class="impact">
@@ -90,7 +91,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
 </section>
 
 <!-- PROGRAMS -->
-<section id="programs" class="section light-bg">
+<section id="programs" class="section">
     <h2>Our Skill Development Programs</h2>
     <p class="section-text">
         Anandam Foundation Trust offers a wide range of vocational and
@@ -126,7 +127,7 @@ For adults and women, Anandam Foundation provides vocational and income-generati
 </section>
 
 <!-- ENGAGE -->
-<section id="engage" class="section dark-bg">
+<section id="engage" class="section light-bg">
     <h2>Work With Us</h2>
     <p class="section-text">
         Join hands with Anandam Foundation to contribute your time,
