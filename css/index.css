@@ -1,5 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+    --white: #ffffff;
+    --black: #2b101e;
+    --bgpink: rgb(255, 248, 251);
+    --dpink: #d7068e;
+    --mpink: #fef1f6;
+    --lpink: #ffe4f2;
+    --brown: #7e5568;
+}
 *{
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
+}
+body, html{
+    font-family: 'Encode Sans Semi Expanded';
+    background-color: var(--bgpink);
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+main{
+    margin-top: 200px;
 }

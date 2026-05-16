@@ -23,6 +23,7 @@
                     <button>Support our mission</button>
                     <button>Explore Programs</button>
                 </div>
+
             </div>
         </section>
     </main>
