@@ -23,8 +23,8 @@
                 </div>
                 <p class="sub-tagline">Anandam Foundation Trust works at the grassroots — equipping women with skills and giving children the tools to learn, dream and rise.</p>
                 <div class="buttons">
-                    <button>Support our mission</button>
-                    <button>Explore Programs</button>
+                    <button class="button-ani">Support our mission <i class="ri-arrow-right-line"></i></button>
+                    <button class="button-ani">Explore Programs</button>
                 </div>
             </div>
             <div class="right">
@@ -32,6 +32,29 @@
                     <img src="images/adult.jpeg" alt="photos">
                 </div>
             </div>
+        </section>
+        <section class="section2">
+            <div class="log-container">
+                <div class="div1">
+                    <p>
+                        12K+ <br>
+                        <span class="subheading-log">Children educated</span>
+                    </p>
+                </div>
+                <div class="div2">
+                    <p>
+                        3.5K+ <br>
+                        <span class="subheading-log">Women trained</span>
+                    </p>
+                </div>
+                <div class="div3">
+                    <p>
+                        80+ <br>
+                        <span class="subheading-log">Villages served</span>
+                    </p>
+                </div>
+            </div>
+            
         </section>
     </main>
     

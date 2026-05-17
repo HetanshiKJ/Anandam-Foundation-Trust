@@ -5,8 +5,8 @@
     --black: #2b101e;
     --bgpink: rgb(255, 248, 251);
     --dpink: #d7068e;
-    --mpink: #fef1f6;
-    --lpink: #ffe4f2;
+    --lpink: #fef1f6;
+    --mpink: #ffe4f2;
     --brown: #7e5568;
 }
 *{
@@ -18,23 +18,30 @@ body, html{
     font-family: 'Encode Sans Semi Expanded';
     background-color: var(--bgpink);
 }
-
+button{
+    transition: transform 0.1s ease-in-out;
+}
 button:hover{
     cursor: pointer;
+}
+.button-ani:hover{
+    transform: scale(1.03);
 }
 .pink{
     color: var(--dpink);
 }
 main{
     margin-top: 200px;
+    padding: 10px 150px;
 }
 .section1{
     display: flex;
-    padding: 10px 150px;
     justify-content: space-between;
+    /* background-color: orange; */
 }
 .section1 .left{
     width: 45%;
+    /* background-color: yellow; */
 }
 
 .section1 .left .since-tag{
@@ -42,7 +49,7 @@ main{
     /* width: 300px; */
     padding: 10px;
     font-size: 12px;
-    border: solid 2px var(--lpink);
+    border: solid 2px var(--mpink);
     background-color: var(--white);
     border-radius: 20px;
     color: var(--brown);
@@ -76,26 +83,31 @@ main{
     padding:15px 20px;
     border: none;
     border-radius: 40px;
-    font-size: 16px;
+    font-size: 15px;
     margin-right: 20px;
     font-family: 'Encode Sans Semi Expanded';
-    font-weight: 400;
+    font-weight: 500;
+}
+.section1 .left button i{
+    font-size: 16px;
 }
 .section1 .left button:nth-child(1){
-    background: linear-gradient(to right,var(--dpink), #f568c3);
+    background: linear-gradient(to right,var(--dpink), #fd60c6);
     color: var(--white);
 }
 .section1 .left button:nth-child(2){
     background-color: var(--white);
-    border: solid 2px var(--lpink);
+    border: solid 2px var(--mpink);
     color: var(--brown);
 }
+
 .left span{
     font-style: italic;
 }
 .section1 .right{
+    margin-left: auto;
     width: 45%;
-    /* background-color: yellow; */
+    /* background-color: red; */
 }
 .section1 .right .img-container{
     height: 400px;
@@ -107,4 +119,32 @@ main{
     height: 100%;
     object-fit: cover;
     border-radius: 40px;
+}
+
+/* section 2 */
+.section2{
+    /* background-color: blue;  */
+    color: var(--black);
+    margin-top: 100px;
+}
+.section2 .log-container{
+    width: 80%;
+    font-family: "Fraunces";
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    font-size: 30px;
+    margin: auto;
+    text-align: center;
+    padding: 20px 0px;
+}
+.log-container .div1, .log-container .div2{
+    border-right: solid 3px var(--mpink);
+}
+
+.section2 span{
+    font-family: 'Encode Sans Semi Expanded';
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--brown);
+    line-height: 0px;
 }
