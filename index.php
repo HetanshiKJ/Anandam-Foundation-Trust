@@ -29,7 +29,9 @@
             </div>
             <div class="right">
                 <div class="img-container">
-                    <img src="images/adult.jpeg" alt="photos">
+                    <img class="image active-img" src="images/adult.jpeg" alt="photos">
+                    <img class="image" src="images/child.jpeg" alt="photos">
+                    <img class="image" src="images/women.jpeg" alt="photos">
                 </div>
             </div>
         </section>
@@ -57,6 +59,7 @@
             
         </section>
     </main>
+    <script src="js/index.js"></script>
     
 </body>
 </html>
