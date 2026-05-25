@@ -1,13 +1,20 @@
 nav{
-    padding: 20px 150px;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: space-between;
     position: fixed;
     top: 0px;
     width: 100%;
     background-color: rgb(255, 248, 251, 0.8);
-    backdrop-filter: blur(20px);
+    backdrop-filter: blur(15px);
+    /* background-color: aquamarine; */
+    z-index: 10;
+}
+nav .nav-container{
+    margin: auto;
+    /* background-color: yellow; */
+    max-width: 1440px;
+    padding: 20px 150px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
 }
 nav .nav1{
     /* background-color: red; */
@@ -34,6 +41,9 @@ nav .nav2{
     font-weight: 500;
     color: var(--black);
 }
+.nav3{
+    display: none;
+}
 
 .nav2 a{
     text-decoration: none;
@@ -54,4 +64,78 @@ nav button{
     font-family: 'Encode Sans Semi Expanded';
     border: none;
     border-radius: 50px;
+}
+
+/* RESPONSIVE */
+
+/* TABLET  */
+@media (max-width: 1024px) {
+    nav .nav-container{
+        margin: 0px;
+        padding: 20px 50px;
+        max-width: 100%;
+   }
+   .nav1 img{
+        width: 100px;
+        height: 100px;
+   }
+   .nav1 {
+        margin: 0px;
+        font-size: 18px;
+   }
+   .nav-container .nav2{
+        display: none;
+   }
+   .nav3{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+   }
+   .nav3 i{
+        font-size: 20px;
+        color: var(--black);
+   }
+}
+
+
+/* MOBILE  */
+@media(max-width: 600px){
+   nav .nav-container{
+    margin: 0px;
+    padding: 10px;
+    max-width: 100vw;
+   }
+   .nav1 img{
+    width: 75px;
+    height: 75px;
+   }
+   .nav1 p{
+    margin: 0px;
+    font-size: 14px;
+   }
+   .nav-container .nav2{
+    display: none;
+   }
+   .nav-container .nav3{
+        box-sizing: border-box;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+   }
+   .nav-container .nav3{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 15px;
+   }
+   .nav3 i{
+        font-size: 20px;
+        color: var(--black);
+   }
+   .nav3 button{
+        font-size: 12px;
+   }
 }
