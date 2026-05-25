@@ -1,4 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@font-face {
+    font-family: 'fraunces';
+    src: url(../fonts/Fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf) format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'fraunces';
+    src: url(../fonts/Fraunces/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf) format('truetype');
+    font-weight: 100 900;
+    font-style: italic;
+}
 
 :root{
     --white: #ffffff;
@@ -15,6 +27,7 @@
     box-sizing: border-box;
 }
 body, html{
+    /* font-family: 'Encode Sans'; */
     font-family: 'Encode Sans Semi Expanded';
     background-color: var(--bgpink);
 }
@@ -62,7 +75,7 @@ main{
 }
 .section1 .left .tag-line{
     font-size: 55px;
-    font-family: 'Fraunces';
+    font-family: 'fraunces';
     font-weight: 500;
     letter-spacing: -2px; 
     font-optical-sizing: none;
@@ -85,6 +98,7 @@ main{
     border-radius: 40px;
     font-size: 15px;
     margin-right: 20px;
+    /* font-family: 'Encode Sans'; */
     font-family: 'Encode Sans Semi Expanded';
     font-weight: 500;
 }
@@ -134,7 +148,7 @@ main{
 }
 .section2 .log-container{
     width: 80%;
-    font-family: "Fraunces";
+    font-family: "fraunces";
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     font-size: 30px;
@@ -147,6 +161,7 @@ main{
 }
 
 .section2 span{
+    /* font-family: 'Encode Sans'; */
     font-family: 'Encode Sans Semi Expanded';
     font-size: 15px;
     font-weight: 400;
