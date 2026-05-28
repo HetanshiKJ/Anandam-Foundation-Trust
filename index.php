@@ -37,23 +37,17 @@
         </section>
         <section class="section2">
             <div class="log-container">
-                <div class="div1">
-                    <p>
-                        <span class="log-title">12K+ </span><br>
-                        <span class="subheading-log">Children educated</span>
-                    </p>
+                <div class="log div1">
+                    <p class="log-title">12K+ </p><br>
+                    <p class="subheading-log">Children educated</p>    
                 </div>
-                <div class="div2">
-                    <p>
-                        <span class="log-title">3.5K+ </span><br>
-                        <span class="subheading-log">Women trained</span>
-                    </p>
+                <div class="div2 log">
+                    <p class="log-title">3.5K+ </p><br>
+                    <p class="subheading-log">Women trained</p> 
                 </div>
-                <div class="div3">
-                    <p>
-                        <span class="log-title">80+ </span><br>
-                        <span class="subheading-log">Villages served</span>
-                    </p>
+                <div class="div3 log">
+                    <p class="log-title">80+ </p><br>
+                    <p class="subheading-log">Villages served</p>
                 </div>
             </div>
         </section>
@@ -105,6 +99,5 @@
         </section>
     </main>
     <script src="js/index.js"></script>
-    
 </body>
 </html>

@@ -158,6 +158,13 @@ main{
     padding: 20px 0px;
     /* background-color: aquamarine; */
 }
+.section2 .log-container .log{
+    /* background-color: pink; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 .section2 .log-container .log-title{
     font-size: 30px;
 }
@@ -179,12 +186,12 @@ main{
 }
 .section3 .heading{
     text-transform: uppercase;
-    font-size: 25px;
+    font-size: 18px;
     letter-spacing: 2px;
     word-spacing: 4px;
     font-weight: 600;
     color: var(--dpink);
-    padding: 0px 0px 20px 0px;
+    /* padding: 0px 0px 20px 0px; */
 }
 
 .section3 .card-container{
@@ -211,6 +218,8 @@ main{
     box-shadow: 0 10px 20px rgba(146, 31, 102, 0.1);
 }
 .section3 .card-container i{
+    width: 100px;
+    height: 100px;
     background-color: var(--lpink);
     font-size: 30px;
     /* background-color: yellow; */
@@ -336,23 +345,26 @@ main{
         /* background-color: blue; */
         padding-bottom: 10px;
     }
-    .section2 .log-container div{
-        padding: 20px;
-        line-height: 13px;
-    }
+   
     .section2 .log-container .subheading-log{
         font-family: 'Encode Sans Semi Expanded';
         font-size: 12px;
         font-weight: 400;
         color: var(--brown);
+        width: 80px;
+        /* background-color: yellow;    */
+        white-space: wrap;
+        text-align: center;
+        margin-top: -10px;
     }
-    .section2 .log-container div{
-        padding: 0px 20px 20px 20px;
+    .section2 .log-container .log{
+        padding-bottom: 20px;
     }
     .section3 .card-container{
         display: flex;
         flex-direction: column;
         gap: 10px;
+        margin-top: 10px;
     }
     .section3 .card-container i{
         font-size: 25px;
@@ -360,7 +372,6 @@ main{
     }
     .section3 .card-container .card-heading{
         margin-top: 35px;
-        
     }
     .section3{
         margin-top: 50px;
@@ -368,4 +379,6 @@ main{
     .section3 .card-container .card{
         padding: 30px 20px;
     }
+    
+    
 }
