@@ -39,24 +39,69 @@
             <div class="log-container">
                 <div class="div1">
                     <p>
-                        12K+ <br>
+                        <span class="log-title">12K+ </span><br>
                         <span class="subheading-log">Children educated</span>
                     </p>
                 </div>
                 <div class="div2">
                     <p>
-                        3.5K+ <br>
+                        <span class="log-title">3.5K+ </span><br>
                         <span class="subheading-log">Women trained</span>
                     </p>
                 </div>
                 <div class="div3">
                     <p>
-                        80+ <br>
+                        <span class="log-title">80+ </span><br>
                         <span class="subheading-log">Villages served</span>
                     </p>
                 </div>
             </div>
-            
+        </section>
+        <section class="section3">
+            <p class="heading">
+                What we do
+            </p>
+            <p class="tag-line">
+                Programs that change lives
+            </p>
+            <div class="card-container">
+                <div class="card">
+                    <i class="ri-book-open-line"></i>
+                    <div class="card-heading">
+                        Educational Kits
+                    </div>
+                    <div class="card-content">
+                        Notebooks, stationery and learning materials delivered to children in under-resourced schools every term.
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="ri-presentation-fill"></i>
+                    <div class="card-heading">
+                        Vocational Courses
+                    </div>
+                    <div class="card-content">
+                        vocational courses helping women launch home-based businesses and increasing financial literacy.
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="ri-macbook-line"></i>
+                    <div class="card-heading">
+                        Digital Literacy
+                    </div>
+                    <div class="card-content">
+                        Basic computing, smartphone and online-banking workshops for women re-entering the workforce.
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="ri-service-line"></i>
+                    <div class="card-heading">
+                        Mentorship & Wellness
+                    </div>
+                    <div class="card-content">
+                        One-on-one mentoring, financial literacy, and health awareness sessions in partner communities.
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
     <script src="js/index.js"></script>
