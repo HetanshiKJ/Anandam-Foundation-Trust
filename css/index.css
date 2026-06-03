@@ -43,6 +43,15 @@ button:hover{
 .pink{
     color: var(--dpink);
 }
+.heading{
+    text-transform: uppercase;
+    font-size: 18px;
+    letter-spacing: 2px;
+    word-spacing: 4px;
+    font-weight: 600;
+    color: var(--dpink);
+    /* padding: 0px 0px 20px 0px; */
+}
 main{
     max-width: 1440px;
     margin: auto;
@@ -74,7 +83,7 @@ main{
     padding-right: 5px;
     color: var(--dpink);
 }
-.section1 .left .tag-line, .section3 .tag-line{
+.section1 .left .tag-line, .section3 .tag-line, .section4 .tag-line{
     font-size: 55px;
     font-family: 'fraunces';
     font-weight: 500;
@@ -85,7 +94,7 @@ main{
     line-height: 60px;
     padding: 20px 0px;
 }
-.section1 .left .sub-tagline{
+.section1 .left .sub-tagline, .section4 .sub-tagline{
     font-size: 18px;
     color: var(--brown);
     font-weight: 400;
@@ -184,16 +193,6 @@ main{
 .section3{
     margin-top: 100px;
 }
-.section3 .heading{
-    text-transform: uppercase;
-    font-size: 18px;
-    letter-spacing: 2px;
-    word-spacing: 4px;
-    font-weight: 600;
-    color: var(--dpink);
-    /* padding: 0px 0px 20px 0px; */
-}
-
 .section3 .card-container{
     margin: 50px 0px 0px 0px;
     display: grid;
@@ -246,10 +245,67 @@ main{
     background-color: var(--dpink);
     color: var(--white)
 }
+/* section 4 */
 
-
-
-
+.section4{
+    margin-top: 100px;
+    color: var(--black);
+    /* background-color: crimson; */
+}
+.section4 .tags-container{
+    margin: 20px 0px;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: space-between;
+    flex-direction: column;
+    /* background-color: blue; */
+}
+.section4 .tags-container .tags-div{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    /* align-items: flex-start; */
+}
+.section4 .tags-div .tags{
+    /* background-color: pink; */
+    background-color: var(--white);
+    white-space: nowrap;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: solid 1px var(--mpink);
+    transition: border 0.2s ease;
+    color: var(--brown);
+    font-weight: 400;
+}
+.section4 .tags-div .tags:hover{
+    cursor: pointer;
+    border: solid 1px var(--dpink);
+}
+.section4 .tags-container .course-no .no{
+    font-family: 'Fraunces';
+    /* background-color: yellow; */
+    font-weight: 600;
+    font-size: 35px;   
+}
+.section4 .tags-container .course-no{
+    margin: 30px 5px;
+}
+.section4 .tags-container .course-no span:nth-child(2){
+    font-size: 16px;
+    color: var(--brown);
+    font-weight: 500;
+}
+.section4 .sub-tagline{
+    /* background-color: yellow; */
+    width: 65%;
+    margin-bottom: 50px;
+}
+.section4 .tags-container .active-tag{
+    background-color: var(--dpink);
+    color: var(--white);
+    border: solid 1px var(--dpink);
+    transition: background-color 0.3s ease;
+}
 
 
 
@@ -297,7 +353,7 @@ main{
         font-size: 16px;
     }
     .section3 .card-container .card-heading{
-        font-size: 20px;
+        font-size: 2.6vw;
     }
 }
 
@@ -372,6 +428,7 @@ main{
     }
     .section3 .card-container .card-heading{
         margin-top: 35px;
+        font-size: 5vw;
     }
     .section3{
         margin-top: 50px;

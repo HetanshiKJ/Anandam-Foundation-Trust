@@ -97,6 +97,52 @@
                 </div>
             </div>
         </section>
+        <section class="section4">
+            <div class="courses-intro">
+                <p class="heading">
+                    Courses for women
+                </p>
+                <p class="tag-line">
+                    17 courses. One open door.
+                </p>
+                <p class="sub-tagline">
+                    From a sewing machine to a smartphone — each course is a step toward independence, taught by mentors who've walked the same path.
+                </p>
+            </div>
+            <div class="tags-container">
+                <div class="tags-div">
+                    <p class="tags active-tag">
+                        All
+                    </p>
+                    <p class="tags">
+                        Beauty and Salon
+                    </p>
+                    <p class="tags">
+                        Tailoring and Design
+                    </p>
+                    <p class="tags">
+                        Crafts and Baking
+                    </p>
+                    <p class="tags">
+                        Digital and IT
+                    </p>
+                    <p class="tags">
+                        Communication
+                    </p>
+                    <p class="tags">
+                        Appliance Repair
+                    </p>
+                </div>
+                <p class="course-no">
+                    <span class="no">17</span> <span>courses</span>
+                </p>
+            </div>
+            <div class="course-container">
+                <div class="all">
+
+                </div>
+            </div>
+        </section>
     </main>
     <script src="js/index.js"></script>
 </body>
