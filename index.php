@@ -111,35 +111,338 @@
             </div>
             <div class="tags-container">
                 <div class="tags-div">
-                    <p class="tags active-tag">
+                    <p class="tags active-ct" data-target="all">
                         All
                     </p>
-                    <p class="tags">
+                    <p class="tags" data-target="beauty">
                         Beauty and Salon
                     </p>
-                    <p class="tags">
+                    <p class="tags" data-target="tailoring">
                         Tailoring and Design
                     </p>
-                    <p class="tags">
+                    <p class="tags" data-target="crafts">
                         Crafts and Baking
                     </p>
-                    <p class="tags">
+                    <p class="tags" data-target="digital">
                         Digital and IT
                     </p>
-                    <p class="tags">
+                    <p class="tags" data-target="communication">
                         Communication
                     </p>
-                    <p class="tags">
+                    <p class="tags" data-target="repair">
                         Appliance Repair
                     </p>
                 </div>
                 <p class="course-no">
-                    <span class="no">17</span> <span>courses</span>
+                    <span class="no">17</span> <span class="course-spelling">courses</span>
                 </p>
             </div>
             <div class="course-container">
-                <div class="all">
-
+                <div class="course-card" data-category="beauty">
+                    <i class="ri-sparkling-2-fill"></i>
+                    <p class="course-heading">
+                        Beauty Parlour and Salon Training
+                    </p>
+                    <p class="course-tag">
+                        Beauty and Salon
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="beauty">
+                    <i class="ri-brush-line"></i>
+                    <p class="course-heading">
+                        Nail Art & Nail Extensions
+                    </p>
+                    <p class="course-tag">
+                        Beauty and Salon
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="beauty">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Bridal Makeup and Styling
+                    </p>
+                    <p class="course-tag">
+                        Beauty and Salon
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="beauty">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Mehndi (Henna) Art
+                    </p>
+                    <p class="course-tag">
+                        Beauty and Salon
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="tailoring">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Tailoring and Dress making
+                    </p>
+                    <p class="course-tag">
+                        Tailoring and Design
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="tailoring">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Fashion Design
+                    </p>
+                    <p class="course-tag">
+                        Tailoring and Design
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="tailoring">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Embroidery and Hand Work
+                    </p>
+                    <p class="course-tag">
+                        Tailoring and Design
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="crafts">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Home Decoration and Craft Work
+                    </p>
+                    <p class="course-tag">
+                        Crafts and Baking
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="crafts">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Chocolate Making
+                    </p>
+                    <p class="course-tag">
+                        Crafts and Baking
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="crafts">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Bakery & Cake Making 
+                    </p>
+                    <p class="course-tag">
+                        Crafts and Baking
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="digital">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Computer Basics
+                    </p>
+                    <p class="course-tag">
+                        Digital and IT
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="digital">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                        Advance Computer (CCC + Tally)
+                    </p>
+                    <p class="course-tag">
+                        Digital and IT
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="digital">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                       Digital Marketing Fundamentals
+                    </p>
+                    <p class="course-tag">
+                        Digital and IT
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="communication">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                       Spoken English
+                    </p>
+                    <p class="course-tag">
+                        Communication
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="repair">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                       Mobile Repairing (Basic and Advance)
+                    </p>
+                    <p class="course-tag">
+                        Appliance Repair
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="repair">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                       AC & Refrigerator Repairing
+                    </p>
+                    <p class="course-tag">
+                        Appliance Repair
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
+                </div>
+                <div class="course-card" data-category="repair">
+                    <i class="ri-scissors-line"></i>
+                    <p class="course-heading">
+                       Home Appliance Repairing
+                    </p>
+                    <p class="course-tag">
+                        Appliance Repair
+                    </p>
+                    <hr>
+                    <div class="course-details">
+                        <p class="duration">
+                            6 months
+                        </p>
+                        <p class="price">
+                            Free
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
