@@ -139,10 +139,12 @@
             </div>
             <div class="course-container">
                 <div class="course-card" data-category="beauty">
-                    <i class="ri-sparkling-2-fill"></i>
-                    <p class="course-heading">
-                        Beauty Parlour and Salon Training
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-sparkling-2-line"></i>
+                        <p class="course-heading">
+                            Beauty Parlour and Salon Training
+                        </p>
+                    </div>  
                     <p class="course-tag">
                         Beauty and Salon
                     </p>
@@ -157,10 +159,12 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="beauty">
-                    <i class="ri-brush-line"></i>
-                    <p class="course-heading">
-                        Nail Art & Nail Extensions
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-brush-line"></i>
+                        <p class="course-heading">
+                            Nail Art & Nail Extensions
+                        </p>
+                    </div>
                     <p class="course-tag">
                         Beauty and Salon
                     </p>
@@ -175,10 +179,12 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="beauty">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Bridal Makeup and Styling
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-pencil-ruler-line"></i>
+                        <p class="course-heading">
+                            Bridal Makeup and Styling
+                        </p>
+                    </div> 
                     <p class="course-tag">
                         Beauty and Salon
                     </p>
@@ -193,10 +199,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="beauty">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Mehndi (Henna) Art
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-pencil-line"></i>
+                        <p class="course-heading">
+                            Mehndi (Henna) Art
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Beauty and Salon
                     </p>
@@ -211,10 +220,12 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="tailoring">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Tailoring and Dress making
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-scissors-line"></i>
+                        <p class="course-heading">
+                            Tailoring and Dress making
+                        </p>
+                    </div>
                     <p class="course-tag">
                         Tailoring and Design
                     </p>
@@ -229,10 +240,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="tailoring">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Fashion Design
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-t-shirt-line"></i>
+                        <p class="course-heading">
+                            Fashion Design
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Tailoring and Design
                     </p>
@@ -247,10 +261,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="tailoring">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Embroidery and Hand Work
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-flower-line"></i>
+                        <p class="course-heading">
+                            Embroidery and Hand Work
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Tailoring and Design
                     </p>
@@ -265,10 +282,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="crafts">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Home Decoration and Craft Work
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-home-heart-line"></i>
+                        <p class="course-heading">
+                            Home Decoration and Craft Work
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Crafts and Baking
                     </p>
@@ -283,10 +303,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="crafts">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Chocolate Making
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-table-2"></i>
+                        <p class="course-heading">
+                            Chocolate Making
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Crafts and Baking
                     </p>
@@ -301,10 +324,12 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="crafts">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Bakery & Cake Making 
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-cake-line"></i>
+                        <p class="course-heading">
+                            Bakery & Cake Making 
+                        </p>
+                    </div>
                     <p class="course-tag">
                         Crafts and Baking
                     </p>
@@ -319,10 +344,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="digital">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Computer Basics
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-computer-line"></i>
+                        <p class="course-heading">
+                            Computer Basics
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Digital and IT
                     </p>
@@ -337,10 +365,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="digital">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                        Advance Computer (CCC + Tally)
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-calculator-line"></i>
+                        <p class="course-heading">
+                            Advance Computer (CCC + Tally)
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Digital and IT
                     </p>
@@ -355,10 +386,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="digital">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                       Digital Marketing Fundamentals
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-megaphone-line"></i>
+                        <p class="course-heading">
+                        Digital Marketing Fundamentals
+                        </p>
+                    </div>
+
                     <p class="course-tag">
                         Digital and IT
                     </p>
@@ -373,10 +407,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="communication">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                       Spoken English
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-translate-2"></i>
+                        <p class="course-heading">
+                            Spoken English
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Communication
                     </p>
@@ -391,10 +428,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="repair">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                       Mobile Repairing (Basic and Advance)
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-smartphone-line"></i>
+                        <p class="course-heading">
+                            Mobile Repairing (Basic and Advance)
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Appliance Repair
                     </p>
@@ -409,10 +449,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="repair">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                       AC & Refrigerator Repairing
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-fridge-line"></i>
+                        <p class="course-heading">
+                            AC & Refrigerator Repairing
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Appliance Repair
                     </p>
@@ -427,10 +470,13 @@
                     </div>
                 </div>
                 <div class="course-card" data-category="repair">
-                    <i class="ri-scissors-line"></i>
-                    <p class="course-heading">
-                       Home Appliance Repairing
-                    </p>
+                    <div class="icon-name">
+                        <i class="ri-speaker-3-line"></i>
+                        <p class="course-heading">
+                            Home Appliance Repairing
+                        </p>
+                    </div>
+                    
                     <p class="course-tag">
                         Appliance Repair
                     </p>
