@@ -492,7 +492,165 @@
                 </div>
             </div>
         </section>
+        <section class="section5">
+            <div class="section5-container">
+                <div class="section5-intro">
+                    <div class="section5-headings">
+                        <p class="heading">
+                            Course Review
+                        </p>
+                        <p class="tag-line">
+                            Stories from our <br>women graduates
+                        </p>
+                    </div>
+                    <div class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-line"></i>
+                        <p class="star-text">4.9 ratings from 600+ graduates</p>
+                    </div>
+                </div>
+                <div class="comments">
+                    <div class="comment-card">
+                        <div class="comment-star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-half-line"></i>
+                        </div>
+                        <p class="comment-text">
+                        “I had never held a sewing machine before. Today I run a small boutique from my home and put both my daughters in school.” 
+                        </p>
+                        <div class="comment-id">
+                            <img src="images/woman.jpg" alt="" class="profile">
+                            <div class="c-name">
+                                <p>Sunita Devi</p>
+                                <p class="c-course">
+                                Fashion Design Course Batch'24
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-half-line"></i>
+                        </div>
+                        <p class="comment-text">
+                        “I had never held a sewing machine before. Today I run a small boutique from my home and put both my daughters in school.” 
+                        </p>
+                        <div class="comment-id">
+                            <img src="images/woman.jpg" alt="" class="profile">
+                            <div class="c-name">
+                                <p>Sunita Devi</p>
+                                <p class="c-course">
+                                Fashion Design Course Batch'24
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-star">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-half-line"></i>
+                        </div>
+                        <p class="comment-text">
+                        “I had never held a sewing machine before. Today I run a small boutique from my home and put both my daughters in school.” 
+                        </p>
+                        <div class="comment-id">
+                            <img src="images/woman.jpg" alt="" class="profile">
+                            <div class="c-name">
+                                <p>Sunita Devi</p>
+                                <p class="c-course">
+                                Fashion Design Course Batch'24
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section6">
+            <div class="section6-container">
+                <div class="section6-content">
+                        <div class="s6-left">
+                        <p class="heading">
+                            Support Us
+                        </p>
+                        <p class="tag-line">
+                            Be the reason a child smiles tomorrow.
+                        </p>
+                        <p class="sub-tagline">
+                            100% of every donation goes directly to programs. Choose a way to give that fits you — every contribution carries a story forward.
+                        </p>  
+                        
+                    </div>
+                    <div class="s6-right">
+                        <ul>
+                            <li>
+                                <i class="ri-gift-2-line"></i>
+                                <div>   
+                                    <p class="li-heading">
+                                        One-time gift
+                                    </p>
+                                    <p class="li-content">
+                                        ₹500 funds a complete educational kit for one child.
+                                    </p>
+                                </div>
+                                
+                            </li>
+                            <li>
+                                <i class="ri-repeat-line"></i>
+                                <div>   
+                                    <p class="li-heading">
+                                        Monthly giving
+                                    </p>
+                                    <p class="li-content">
+                                        ₹1,200/month sponsors a woman's full vocational course.
+                                    </p>
+                                </div>
+                                
+                            </li>
+                            <li>
+                                <i class="ri-group-line"></i>
+                                <div>   
+                                    <p class="li-heading">
+                                        Volunteer
+                                    </p>
+                                    <p class="li-content">
+                                        Teach, mentor or run a workshop in your nearest center.
+                                    </p>
+                                </div>
+                                
+                            </li>
+                            
+                        </ul>  
+                        
+                        <div class="img-container">
+                            <img class="image" src="images/child.jpeg" alt="photos">
+                        </div>
+                    </div>
+                    <button>Donate now <i class="ri-arrow-right-line"></i></button>
+                </div>
+                    
+            </div>
+            
+        </section>
     </main>
+    <?php 
+        include 'components/footer.html'; 
+    ?>
     <script src="js/index.js"></script>
 </body>
 </html>
