@@ -36,7 +36,7 @@ footer .footer1 .logo-name{
 footer .footer1 .footer-tagline{
     width: 300px;
     font-size: 18px;
-    font-weight: 500;
+    font-weight: 400;
     margin-top: 20px;
     color: var(--brown);
 }
@@ -124,4 +124,11 @@ footer a:hover{
     .copyright{
         font-size: 14px;
     }
+    footer .footer1 .footer-tagline, footer .footer2 li a, footer .footer3 a{
+        font-size: 14px;
+    }
+    footer .footer3 .footer-heading, footer .footer2 .footer-heading{
+        font-size: 16px;
+    }
+    
 }

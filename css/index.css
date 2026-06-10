@@ -873,7 +873,7 @@ main{
         gap: 10px;
     }
     .section5 .comments{
-        gap: 10px;
+        gap: 15px;
     }
     .section6 .section6-container .section6-content{
         display: flex;
@@ -899,5 +899,28 @@ main{
     }
     .section6 .section6-container button:hover{
         border: 1px solid var(--lpink);
+    }
+    .section6 .s6-right .img-container{
+        width: 450px;
+        height: 250px;
+        /* background-color: red; */
+        position: relative;
+    }
+    .section5 .comments .comment-card{
+        padding: 25px;
+    }
+    .section5 .comments .comment-card .comment-text{
+        font-size: 14px;
+    }
+    .section5 .comments .comment-card .c-name p:nth-child(1){
+        font-size: 16px;
+    }
+    .section5 .comments .comment-card .comment-id .c-name .c-course{
+        font-size: 12px;
+    }
+    .section6 li .li-heading{
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 5px;
     }
 }
