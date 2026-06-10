@@ -42,6 +42,8 @@ footer .footer1 .footer-tagline{
 }
 footer .footer1 .logo-name p{
     margin-left: 10px;
+    color: var(--black);
+    font-weight: 500;
 }
 footer .footer-heading{
     font-size: 20px;
@@ -90,4 +92,36 @@ footer a:hover{
     color: var(--brown);
     font-weight: 400;   
     border-top: solid 1px var(--mpink);
+}
+
+/* RESPONSIVE */
+
+/* TABLET */
+@media (max-width: 1024px){
+    footer{
+        width: 100vw;
+        flex-direction: column;
+        gap: 30px;
+        padding:20px 50px;
+    }
+
+    footer .footer1 .footer-tagline{
+        width: 100%;
+    }
+}
+
+/* MOBILE */
+@media(max-width: 600px){
+    footer{
+        padding:20px 10px;
+    }
+    footer .footer1 .footer-tagline{
+        font-size: 16px;
+    }
+    footer .footer1 .logo-name p{
+        font-size: 20px;
+    }
+    .copyright{
+        font-size: 14px;
+    }
 }

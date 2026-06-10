@@ -63,7 +63,7 @@ nav button{
     font-size: 16px;
     font-weight: 500;
     font-family: 'Encode Sans Semi Expanded';
-    border: 2px solid transparent;
+    border: 1px solid transparent;
     border-radius: 50px;
 }
 
@@ -74,7 +74,7 @@ nav button{
     nav .nav-container{
         margin: 0px;
         padding: 20px 50px;
-        max-width: 100%;
+        width: 100vw;
    }
    .nav1 img{
         width: 100px;
@@ -138,5 +138,7 @@ nav button{
    }
    .nav3 button{
         font-size: 12px;
+        padding: 10px 15px;
+        border-radius: 50px;
    }
 }

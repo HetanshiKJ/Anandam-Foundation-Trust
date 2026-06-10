@@ -40,7 +40,7 @@ button:hover{
 .button-ani:hover, .section1 .buttons .button-ani:hover{
     background-color: var(--white);
     color: var(--dpink);
-    border: 2px solid var(--dpink);
+    border: 1px solid var(--dpink);
 }
 .pink{
     color: var(--dpink);
@@ -138,7 +138,7 @@ main{
 }
 .section1 .left button:nth-child(2):hover{
     background-color: rgba(248, 228, 245, 0.1);
-    border: 2px solid var(--mpink);
+    border: 1px solid var(--mpink);
     color: var(--brown);
 }
 
@@ -492,11 +492,11 @@ main{
     /* background-color: yellow; */
 }
 .section6 .section6-container .section6-content{
-    /* background: linear-gradient(
+    background: linear-gradient(
                 135deg,
                 var(--dpink) 0%,
                 #f135b0 30%,
-                var(--lpink) 100%); */
+                var(--lpink) 100%);
     /* background: linear-gradient(
         45deg,
         var(--white) 0%,
@@ -507,7 +507,7 @@ main{
     border-radius: 40px;
     box-shadow: 0 10px 20px rgba(146, 31, 102, 0.1);
     /* background: linear-gradient(90deg, var(--dpink) 0%, #FFE9F0 100%); */
-    background: linear-gradient(to right,#E93499, #f868c6);
+    /* background: linear-gradient(to right,#E93499, #f868c6); */
 }
 .section6 .section6-container .s6-right{
     display: flex;
@@ -582,8 +582,8 @@ main{
     width: 200px;
     margin-top: 20px;
     background-color: var(--white);
-    border: 2px solid transparent;
-    font-size: 18px;
+    border: 1px solid transparent;
+    font-size: 16px;
     border-radius: 40px;
     color: var(--black);
     font-weight: 500;
@@ -593,7 +593,7 @@ main{
 }
 .section6 .section6-content button:hover{
     background-color: #ffe4f2;
-    border: 2px solid rgb(250, 168, 225);
+    border: 1px solid rgb(250, 168, 225);
     /* color: var(--dpink); */
 }
 .section6 .s6-left *{
@@ -630,8 +630,12 @@ main{
 /* TABLET  */
 @media (max-width: 1024px) {
    main{
-        width: 100vw;
-        padding: 140px 50px 20px 50px;
+        padding: 140px 0px 0px 0px;
+        /* background-color: crimson; */
+    }
+    .section1, .section2, .section3, .section4{
+        padding:0px 50px;
+        /* background-color: pink; */
     }
    .section1{
         /* background-color: pink; */
@@ -652,7 +656,6 @@ main{
         width: 100%;
         margin: 40px 0px 0px 0px;
     }
-
    .section2{
         margin-top: 30px;
     }
@@ -683,18 +686,73 @@ main{
     .section4 .course-card .course-tag{
         display: none;
     }
+    .section4 .course-container .course-card:hover{
+        transform: translateY(0px);
+    }
+    .section5{
+        /* background-color: yellow; */
+        width: 100vw;
+        margin-top: 30px;
+    }
+    .section5 .section5-container, .section6 .section6-container{
+        padding:50px;
+        /* background-color: red;    */
+    }
+    .section5 .section5-intro{
+        flex-direction: column;
+    }
+    .section5 .section5-intro .stars{
+        justify-content: flex-start;
+        padding:10px 0px;
+    }
+    .section5 .comments{
+        flex-direction: column;
+    }
+    .section5 .comments .comment-card .comment-id{
+        justify-content: left;
+    }
+    .section5 .comments .comment-card .comment-id img{
+        width: 50px;
+        height: 50px;
+    }
+    .section6 .section6-container .section6-content{
+        display: flex;
+        flex-direction: column;
+        padding: 50px;
+    }
+    .section6 .section6-container .s6-right{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .section6 .section6-container .s6-right ul{
+        /* background-color: yellow; */
+        width: 100%;
+    }
+    .section6 .section6-container .s6-right .img-container{
+        width:100%;
+    }
+    
    
 }
 
 /* MOBILE  */
 @media(max-width: 600px){
     main{
-        padding: 120px 20px 10px 20px;
+        padding: 140px 0px 0px 0px;
+        /* background-color: crimson; */
+    }
+    .section1, .section2, .section3, .section4{
+        padding:0px 10px;
+        /* background-color: pink; */
     }
     .heading{
         font-size: 16px;
     }   
-    .section1 .left .tag-line, .section3 .tag-line, .section4 .tag-line{
+    .button-ani:hover, .section1 .buttons .button-ani:hover{
+        border: 1px solid var(--dpink);
+    }
+    
+    .section1 .left .tag-line, .section3 .tag-line, .section4 .tag-line, .section5 .tag-line, .section6 .tag-line{
         font-size: 40px;
         line-height: 1;
         width: 100%;
@@ -715,6 +773,9 @@ main{
     .section1 .left .buttons button{
         padding: 15px 25px;
         font-size: 14px;
+    }
+    .section1 .right img{
+        box-shadow: 0 10px 30px rgba(236, 50, 165, 0.3);
     }
     .section2 .log-container span{
         font-size: 12px;
@@ -770,6 +831,7 @@ main{
     }
     .section4 .course-container{
         grid-template-columns: 1fr 1fr;
+        gap: 7px;
     }
     .section4 .course-container .course-card{
         /* height: 150px;  */
@@ -795,5 +857,47 @@ main{
     }
     .section4 .course-container .course-card i{
         font-size: 20px;
+    }
+    .section5 .section5-container, .section6 .section6-container{
+        padding:50px 10px;
+        /* background-color: red;    */
+    }
+    .section5 .section5-intro .stars i{
+    font-size: 25px;
+    }
+    .section5 .section5-intro .stars{
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .section5 .comments{
+        gap: 10px;
+    }
+    .section6 .section6-container .section6-content{
+        display: flex;
+        flex-direction: column;
+        padding:50px 30px;
+    }
+    .section6 .section6-container .s6-right{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .section6 .section6-container .section6-content button{
+        padding:15px 10px;
+        font-size: 16px;
+    }
+    .section6 .section6-container .section6-content .sub-tagline{
+        font-size: 16px;
+    }
+    .section6 .section6-content .s6-right .li-content{
+        font-size: 14px;
+    }
+    .section6 .section6-container button{
+        border: 1px solid transparent;
+    }
+    .section6 .section6-container button:hover{
+        border: 1px solid var(--lpink);
     }
 }

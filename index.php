@@ -504,11 +504,14 @@
                         </p>
                     </div>
                     <div class="stars">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-half-line"></i>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-half-line"></i>
+                        </div>
+                        
                         <p class="star-text">4.9 ratings from 600+ graduates</p>
                     </div>
                 </div>
@@ -629,7 +632,7 @@
                                         Volunteer
                                     </p>
                                     <p class="li-content">
-                                        Teach, mentor or run a workshop in your nearest center.
+                                        Teach, mentor or run a workshop at our center.
                                     </p>
                                 </div>
                                 
