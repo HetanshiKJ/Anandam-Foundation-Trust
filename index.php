@@ -12,7 +12,7 @@
         include 'components/header.html'; 
     ?>
     <main>
-        <section class="section1">
+        <section class="section1" id="about-us">
             <div class="left">
                 <div class="since-tag">
                     <i class="ri-shining-fill"></i>
@@ -97,7 +97,7 @@
                 </div>
             </div>
         </section>
-        <section class="section4">
+        <section class="section4" id="courses">
             <div class="courses-intro">
                 <p class="heading">
                     Courses for women
@@ -584,7 +584,7 @@
                 </div>
             </div>
         </section>
-        <section class="section6">
+        <section class="section6" id="support-us">
             <div class="section6-container">
                 <div class="section6-content">
                         <div class="s6-left">

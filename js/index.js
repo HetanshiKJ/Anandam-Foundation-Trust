@@ -57,3 +57,24 @@ allTags.forEach(tag => {
         });
     });
 });
+
+//navigation: mobile menu
+const hamburger = document.querySelector('.ri-menu-line');
+const mobileMenu = document.querySelector('.mobile-menu');
+let menuOpen = false;
+console.log(hamburger, menuOpen, mobileMenu);
+
+hamburger.addEventListener('click', () =>{
+    if (menuOpen === false)
+    {
+        mobileMenu.style.display = 'flex';
+        menuOpen = true;
+        hamburger.style.color = 'var(--dpink)';
+    }
+    else if (menuOpen === true)
+    {
+        mobileMenu.style.display = "none";
+        menuOpen = false;
+        hamburger.style.color = 'var(--black)';
+    }
+});

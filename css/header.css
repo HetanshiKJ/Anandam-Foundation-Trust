@@ -66,7 +66,40 @@ nav button{
     border: 1px solid transparent;
     border-radius: 50px;
 }
+nav .mobile-menu{
+    display: none;
+    position: fixed;
+    top: 141px;
+    right: 0;
+}
 
+nav .hamburger:hover{
+    color: var(--dpink);
+    cursor: pointer;
+}
+
+nav .mobile-menu li{
+    list-style: none;
+    padding: 20px 50px 20px 100px;
+    text-align: right;
+    background-color: rgb(255, 248, 251, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--mpink);
+    border-left: 1px solid var(--mpink);
+}
+nav .mobile-menu li:hover{
+    background-color: aquamarine;
+    background-color: rgba(254, 241, 246, 0.95);
+    cursor: pointer;
+}
+nav .mobile-menu li:hover a{
+    color: var(--black);
+}
+nav .mobile-menu a{
+    color: var(--brown);
+    text-decoration: none;
+    font-weight: 400;
+}
 /* RESPONSIVE */
 
 /* TABLET  */
@@ -94,9 +127,10 @@ nav button{
         gap: 30px;
    }
    .nav3 i{
-        font-size: 20px;
+        font-size:25px;
         color: var(--black);
    }
+  
 }
 
 
@@ -141,4 +175,7 @@ nav button{
         padding: 10px 15px;
         border-radius: 50px;
    }
+   nav .mobile-menu{
+    top: 96px;
+}
 }
