@@ -186,6 +186,7 @@ main{
     grid-template-columns:repeat(3, 1fr);
     font-size: 30px;
     margin: 0 auto;
+    padding: 20px 0px 0px 0px;
     text-align: center;
     box-sizing: border-box;
     /* background-color: aquamarine; */
@@ -792,7 +793,6 @@ main{
         font-size: 12px;
     }
     .section2 .log-container .log{
-        background-color: pink;
         display: flex;
         flex-direction: column;
         justify-content: center;
