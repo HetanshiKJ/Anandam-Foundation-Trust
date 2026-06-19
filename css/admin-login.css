@@ -31,11 +31,13 @@ body{
     box-sizing: border-box;
 }
 main{
+    /* background-color: cadetblue; */
     height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    /* justify-content: center; */
     align-items: center;    
+    padding-top: 10%;
 }
 .admin-login-form label{
     margin-left: 5px;
@@ -79,7 +81,9 @@ main{
     font-family: "fraunces";
     margin: 0px 0px 30px 0px;
     font-size: 35px;
+    font-weight: 500;
     color: var(--dpink);
+    /* text-transform: uppercase; */
 }
 main img{
     width: auto;
@@ -131,7 +135,7 @@ main img{
 }
 
 .sub-heading{
-    font-family: 'Encode Sans Semi Expanded';
+    font-family: 'fraunces';
     font-weight: 500;
     font-size: 14px;
     color: var(--black);
@@ -149,6 +153,16 @@ main .logo{
     width: auto;
     margin-bottom: 20px;
 }
+.invalid{
+    background-color: rgb(255, 215, 215);
+    padding: 10px;
+    margin-bottom: 10px;
+    color: crimson;
+    /* border: 1px solid crimson; */
+    border-radius: 5px;
+    box-shadow: 5px 3px 10px rgba(146, 31, 102, 0.1);
+}
+
 @media(max-width: 1024px){
     main{
         height: 100vh;

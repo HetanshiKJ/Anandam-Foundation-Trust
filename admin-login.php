@@ -1,3 +1,48 @@
+<?php
+
+    $is_invalid = false;
+
+    if($_SERVER['REQUEST_METHOD'] === "POST"){
+        $mysqli = require __DIR__ . "/database.php";
+
+        
+        session_start();
+
+        $sql = "SELECT * FROM admins WHERE email = ?";
+
+        $stmt = $mysqli->prepare($sql);
+        
+        if($stmt){
+            $stmt->bind_param("s", $_POST['email']);
+            $stmt->execute();
+            $result = $stmt->get_result();
+            $user = $result->fetch_assoc();
+        }
+
+        if($user && password_verify($_POST['password'], $user['password_hash'])){
+            
+            session_regenerate_id(true);
+
+            $_SESSION['user_id'] = $user['id'];
+            $_SESSION['admin_logged_in'] = true;
+
+            header('Location: admin-dashboard.php');
+            exit;
+            
+        }
+        else{  
+            $is_invalid = true;
+        }
+
+    }
+    
+?>
+
+
+
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,9 +61,16 @@
         
         <p class="heading">Admin Login</p>
         <form  method="post" class="admin-login-form">
+
+            <?php if($is_invalid): ?>
+                <div class="invalid">
+                    <p class="message">Invalid Email or Password.</p>
+                </div>
+            <?php endif; ?>
+
             <div class="email-div">
                 <label for="email">
-                    Email
+                Email
                 </label>
                 <input type="email" name="email" id="email">
             </div>
