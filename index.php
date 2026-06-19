@@ -28,7 +28,7 @@
                 </div>
             </div>
             <div class="right">
-                <div class="img-container">
+                <div class="s1-img-container">
                     <img class="image active-img" src="images/adult.jpeg" alt="photos">
                     <img class="image" src="images/child.jpeg" alt="photos">
                     <img class="image" src="images/women.jpeg" alt="photos">
@@ -38,15 +38,15 @@
         <section class="section2">
             <div class="log-container">
                 <div class="log div1">
-                    <p class="log-title">12K+ </p><br>
+                    <p class="log-title">12K+ </p>
                     <p class="subheading-log">Children educated</p>    
                 </div>
                 <div class="div2 log">
-                    <p class="log-title">3.5K+ </p><br>
+                    <p class="log-title">3.5K+ </p>
                     <p class="subheading-log">Women trained</p> 
                 </div>
                 <div class="div3 log">
-                    <p class="log-title">80+ </p><br>
+                    <p class="log-title">80+ </p>
                     <p class="subheading-log">Villages served</p>
                 </div>
             </div>
@@ -602,7 +602,7 @@
                     <div class="s6-right">
                         <ul>
                             <li>
-                                <i class="ri-gift-2-line"></i>
+                                <i class="ri-gift-line"></i>
                                 <div>   
                                     <p class="li-heading">
                                         One-time gift
@@ -640,7 +640,7 @@
                             
                         </ul>  
                         
-                        <div class="img-container">
+                        <div class="s6-img-container">
                             <img class="image" src="images/child.jpeg" alt="photos">
                         </div>
                     </div>

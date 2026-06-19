@@ -1,5 +1,5 @@
-const heroImages = document.getElementsByClassName('image');
-const imgContainer = document.querySelector('.img-container')
+const heroImages = document.querySelectorAll('.s1-img-container .image');
+const imgContainer = document.querySelector('.s1-img-container');
 console.log(heroImages);
 let i = 0;
 

@@ -12,6 +12,7 @@
     font-style: italic;
 }
 
+
 :root{
     --white: #ffffff;
     --black: #2b101e;
@@ -28,6 +29,7 @@
 }
 body, html{
     /* font-family: 'Encode Sans'; */
+    box-sizing: border-box;
     font-family: 'Encode Sans Semi Expanded';
     background-color: var(--bgpink);
 }
@@ -150,7 +152,7 @@ main{
     width: 45%;
     /* background-color: red; */
 }
-.section1 .right .img-container{
+.section1 .right .s1-img-container{
     height: 400px;
     width: 100%;
     position: relative;
@@ -176,14 +178,16 @@ main{
     margin-top: 100px;
 }
 .section2 .log-container{
-    width: 80%;
+    /* background-color: lightgreen; */
+    width: 100%;
+    height: auto;
     font-family: "fraunces";
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns:repeat(3, 1fr);
     font-size: 30px;
-    margin: auto;
+    margin: 0 auto;
     text-align: center;
-    padding: 20px 0px;
+    box-sizing: border-box;
     /* background-color: aquamarine; */
 }
 .section2 .log-container .log{
@@ -192,9 +196,12 @@ main{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    margin: 0px;
 }
 .section2 .log-container .log-title{
     font-size: 30px;
+    /* background-color: lightsalmon; */
+    margin: 0px;
 }
 
 .log-container .div1, .log-container .div2{
@@ -206,6 +213,7 @@ main{
     font-size: 16px;
     font-weight: 400;
     color: var(--brown);
+    /* background-color: lightskyblue; */
 }
 
 /* section 3 */
@@ -515,16 +523,16 @@ main{
     justify-content: space-between;
     align-items: center;
 }
-.section6 .s6-right .img-container{
-    width: 450px;
+.section6 .s6-right .s6-img-container{
+    max-width: 450px;
     height: 350px;
     /* background-color: red; */
     position: relative;
 }
 .section6 .s6-right img{
     position: absolute;
-    width: 100%;
-    height: 100%;
+    max-width: 100%;
+    height: auto;
     object-fit: cover;
     border-radius: 20px;
     /* box-shadow: 5px 5px 20px var(--brown); */
@@ -564,8 +572,8 @@ main{
     font-size: 25px;
     padding:15px;
     border-radius: 50%;
-    background-color: var(--mpink);
-    color: var(--brown );
+    background: rgba(255, 255, 255, 0.3);
+    color: var(--white);
 }
 .section6 li .li-heading{
     font-size: 18px;
@@ -582,19 +590,19 @@ main{
     width: 200px;
     margin-top: 20px;
     background-color: var(--white);
-    border: 1px solid transparent;
+    border: 1px solid var(--mpink);
     font-size: 16px;
     border-radius: 40px;
-    color: var(--black);
+    color: var(--brown);
     font-weight: 500;
+    font-family: 'Encode Sans Semi Expanded';
 }
 .section6 .section6-content button i{
     font-size: 20px;
 }
 .section6 .section6-content button:hover{
     background-color: #ffe4f2;
-    border: 1px solid rgb(250, 168, 225);
-    /* color: var(--dpink); */
+
 }
 .section6 .s6-left *{
     color: var(--white);
@@ -728,8 +736,11 @@ main{
         /* background-color: yellow; */
         width: 100%;
     }
-    .section6 .section6-container .s6-right .img-container{
-        width:100%;
+    s6-right .s6-img-container{
+        max-width:100%;
+    }
+    s6-right .s6-img-container img{
+        max-width: 100%;
     }
     
    
@@ -780,8 +791,18 @@ main{
     .section2 .log-container span{
         font-size: 12px;
     }
+    .section2 .log-container .log{
+        background-color: pink;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0px;
+        align-items: center;
+    }       
+    
     .section2 .log-container p{
         font-size: 25px;
+        margin-top: 0px;
     }
     .section1 .right .img-container{
         height: 300px;
@@ -894,17 +915,21 @@ main{
     .section6 .section6-content .s6-right .li-content{
         font-size: 14px;
     }
-    .section6 .section6-container button{
-        border: 1px solid transparent;
-    }
-    .section6 .section6-container button:hover{
+    
+    /* .section6 .section6-container button:hover{
         border: 1px solid var(--lpink);
-    }
-    .section6 .s6-right .img-container{
+    } */
+    .section6 .s6-right .s6-img-container{
         width: 450px;
         height: 250px;
         /* background-color: red; */
         position: relative;
+    }
+    .section6 .s6-right .s6-img-container{
+        max-width:100%;
+    }
+    .section6 .s6-right .s6-img-container img{
+        max-width: 100%;
     }
     .section5 .comments .comment-card{
         padding: 25px;
