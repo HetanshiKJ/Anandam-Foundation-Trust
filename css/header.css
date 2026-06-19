@@ -46,7 +46,8 @@ nav .nav2{
     display: none;
 }
 
-.nav2 a{
+nav .nav2 a{
+    color: var(--brown);
     text-decoration: none;
 }
 .nav2 a:visited{
