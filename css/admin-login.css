@@ -37,8 +37,9 @@ main{
     flex-direction: column;
     /* justify-content: center; */
     align-items: center;    
-    padding-top: 10%;
+    padding-top: 12%;
     background: linear-gradient(135deg, var(--mpink), var(--white));
+    font-family: 'Encode Sans Semi Expanded';
 }
 main img{
     width: auto;
@@ -177,6 +178,7 @@ main .logo{
     margin-bottom: 20px;
 }
 .invalid{
+    font-family: 'Encode Sans Semi Expanded';
     background-color: rgb(255, 215, 215);
     padding: 10px;
     margin-bottom: 10px;
@@ -186,32 +188,83 @@ main .logo{
     box-shadow: 5px 3px 10px rgba(146, 31, 102, 0.1);
 }
 
+main .security-alert{
+    position: absolute;
+    top:30px;
+    padding: 10px;
+    font-family: 'Encode Sans Semi Expanded';
+    background-color: rgb(255, 215, 215);
+    padding: 10px;
+    margin-bottom: 10px;
+    color: crimson;
+    /* border: 1px solid crimson; */
+    border-radius: 5px;
+    box-shadow: 5px 3px 10px rgba(146, 31, 102, 0.1);
+}
+main .back{
+    display: flex;
+    margin: 30px 0px 0px 0px;
+    font-size: 14px;
+    color: var(--brown);
+    font-weight: 500;
+}
+main .back a{
+    text-decoration: none;
+    color: var(--brown);
+}
+/* main .back a:hover{
+    color: var(--black);
+} */
+.back:hover, .back:hover a{
+    color: var(--black);
+}
+main .back a:visited{
+    color: var(--brown);
+}
+main .back i{
+    font-size: 18px;
+    margin: 0px 5px 0px 0px;
+    /* background-color: ; */
+}
 @media(max-width: 1024px){
     main{
         height: 100vh;
         display: flex;
         flex-direction: column;
-        padding: 40% 30px 0px 30px;
+        padding: 45% 30px 0px 30px;
         justify-content: normal;
         align-items: center;   
         box-sizing: border-box;
+    }
+    .form-container{
+        width: 70%;
     }
 }
 
 @media(max-width: 600px){
-    /* main{
-        height: 100vh;
-        display: flex;
-        flex-direction: column;
-        padding: 30% 30px 0px 30px;
-        justify-content: normal;
-        align-items: center;   
-    } */
+    
     main .admin-login-form{
         box-sizing: border-box;
-        max-width: 300px;
+        max-width: 100%;
         /* background-color: red; */
         padding: 20px;
-        margin: 0px;
     }
+    .form-container{
+        width: 100%;
+        font-size: 14px;
+    }
+    .heading{
+        font-size: 16px;
+    }
+    .heading-div .sub-heading, .back{
+        font-size: 12px;
+    }
+    .heading-div i{
+        font-size: 20px;
+    }
+    .admin-login-form .email-div{
+        font-size: 14px;
+        
+    }
+    
 }

@@ -1,13 +1,16 @@
 <?php
+    session_start([
+                'cookie_lifetime' => 0,          
+                'cookie_secure'   => true,       
+                'cookie_httponly' => true,       
+                'cookie_samesite' => 'Strict'    
+            ]);
 
     $is_invalid = false;
 
     if($_SERVER['REQUEST_METHOD'] === "POST"){
+
         $mysqli = require __DIR__ . "/database.php";
-
-        
-        session_start();
-
         $sql = "SELECT * FROM admins WHERE email = ?";
 
         $stmt = $mysqli->prepare($sql);
@@ -54,6 +57,15 @@
 </head>
 <body>
     <main>
+        
+        <?php if(isset($_GET['timeout']) && $_GET['timeout'] == 1): ?>
+            <div class="security-alert">     
+                <p>
+                    You've been logged out due to inactivity for security reasosns.
+                </p>
+        </div>
+        <?php endif; ?>
+    
         <div class="logo">
             <img src="./images/logo-transparent.png" alt="logo" srcset="">
             <p class="sub-heading">Anandam <br> Foundation <br>Trust</p>
@@ -65,7 +77,7 @@
                     <i class="ri-lock-line"></i>
                     <div class="heading-content">
                         <p class="heading">Administrator Login</p>
-                        <p class="sub-heading">restricted access - for admins only</p>
+                        <p class="sub-heading">restricted access - staff only</p>
                     </div>
                     
                 </div>
@@ -93,6 +105,10 @@
                 </div>
                 <input type="submit" value="Login" class="submit">
             </form>
+        </div>
+        <div class="back">
+            <i class="ri-arrow-left-line"></i>
+            <a href="index.php">Back to Homepage</a>
         </div>
         
     </main>
