@@ -38,17 +38,27 @@ main{
     /* justify-content: center; */
     align-items: center;    
     padding-top: 10%;
+    background: linear-gradient(135deg, var(--mpink), var(--white));
+}
+main img{
+    width: auto;
+    height: 75px;
+    /* background-color: yellow; */
+    display: block;
+}
+.form-container{
+    width: 30%;
 }
 .admin-login-form label{
     margin-left: 5px;
 }
 .admin-login-form{ 
     margin: 0 auto;
-    /* width: 40%;  */
+    width: 100%; 
     display: flex;
     flex-direction: column;
-    padding:70px 100px;
-    background-color: var(--lpink);
+    padding:20px;
+    background-color: var(--white);
     border-radius: 20px;
     box-shadow: 0 10px 20px rgba(146, 31, 102, 0.1);
     font-family: 'Encode Sans Semi Expanded';
@@ -79,21 +89,34 @@ main{
 
 .heading{
     font-family: "fraunces";
-    margin: 0px 0px 30px 0px;
-    font-size: 35px;
+    /* margin: 0px 0px 30px 0px; */
+    font-size: 25px;
     font-weight: 500;
-    color: var(--dpink);
+    color: var(--black);
     /* text-transform: uppercase; */
 }
-main img{
-    width: auto;
-    height: 75px;
-    /* background-color: yellow; */
-    display: block;
+.heading-div .sub-heading{
+    font-family: 'Encode Sans Semi Expanded';
+    color: var(--brown);
+}
+.heading-div{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    /* flex-direction: ; */
+    margin: 0px 0px 30px 0px;
+}
+.heading-div i{
+    background-color: var(--lpink);
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 50%;
+    margin: 0px 15px 0px 0px;
+    color: var(--dpink);
 }
 .admin-login-form .submit{
-    width: 60%;
-    padding:10px 30px;
+    width: 100%;
+    padding:10px;
     border-radius: 100px;
     font-size: 16px;
     background: linear-gradient(to right,var(--dpink), #fd60c6);

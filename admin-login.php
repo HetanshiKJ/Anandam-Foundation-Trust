@@ -59,32 +59,42 @@
             <p class="sub-heading">Anandam <br> Foundation <br>Trust</p>
         </div>
         
-        <p class="heading">Admin Login</p>
-        <form  method="post" class="admin-login-form">
-
-            <?php if($is_invalid): ?>
-                <div class="invalid">
-                    <p class="message">Invalid Email or Password.</p>
-                </div>
-            <?php endif; ?>
-
-            <div class="email-div">
-                <label for="email">
-                Email
-                </label>
-                <input type="email" name="email" id="email">
-            </div>
-            <div class="password-div">
-                <label for="password">
-                    Password
-                </label>
-                <div class="icon-div">
-                    <input type="password" name="password" id="password"><i class="ri-eye-line visible" ></i>
+        <div class="form-container">
+            <form  method="post" class="admin-login-form">
+                <div class="heading-div">
+                    <i class="ri-lock-line"></i>
+                    <div class="heading-content">
+                        <p class="heading">Administrator Login</p>
+                        <p class="sub-heading">restricted access - for admins only</p>
+                    </div>
+                    
                 </div>
                 
-            </div>
-            <input type="submit" value="Login" class="submit">
-        </form>
+                <?php if($is_invalid): ?>
+                    <div class="invalid">
+                        <p class="message">Invalid Email or Password.</p>
+                    </div>
+                <?php endif; ?>
+
+                <div class="email-div">
+                    <label for="email">
+                    Email
+                    </label>
+                    <input type="email" name="email" id="email">
+                </div>
+                <div class="password-div">
+                    <label for="password">
+                        Password
+                    </label>
+                    <div class="icon-div">
+                        <input type="password" name="password" id="password"><i class="ri-eye-line visible" ></i>
+                    </div>
+                    
+                </div>
+                <input type="submit" value="Login" class="submit">
+            </form>
+        </div>
+        
     </main>
 </body>
 </html>
