@@ -16,7 +16,7 @@
 :root{
     --white: #ffffff;
     --black: #2b101e;
-    --bgpink: rgb(255, 248, 251);
+    --bgpink: #fff8fb;
     --dpink: #d7068e;
     --lpink: #fef1f6;
     --mpink: #ffe4f2;
@@ -38,11 +38,6 @@ button{
 }
 button:hover{
     cursor: pointer;
-}
-.button-ani:hover, .section1 .buttons .button-ani:hover{
-    background-color: var(--white);
-    color: var(--dpink);
-    border: 1px solid var(--dpink);
 }
 .pink{
     color: var(--dpink);
@@ -73,6 +68,30 @@ main{
 .section1 .left{
     width: 45%;
     /* background-color: yellow; */
+}
+.section1 .navigation-buttons{
+    display: flex;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 7px 15px;
+    position:absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 5px;
+    border-radius: 50px;
+}
+.section1 .navigation-buttons .nav-btn{
+    width: 7px;
+    height: 7px;
+    /* background-color: red; */
+    /* z-index: 1; */
+    border-radius: 50px;
+    background-color: rgb(185, 145, 153);
+    transition: all 0.3s ease-in-out;
+}
+.section1 .navigation-buttons .active-nav-btn{
+    background-color: var(--dpink);
+    width: 25px;
 }
 
 .section1 .left .since-tag{
@@ -111,37 +130,38 @@ main{
     margin-top: 20px;
 }
 .section1 .left button{
-    padding:20px;
+    padding: 15px 20px;
     border: none;
-    border-radius: 40px;
+    border-radius: 100px;
     font-size: 15px;
     margin-right: 20px;
     /* font-family: 'Encode Sans'; */
     font-family: 'Encode Sans Semi Expanded';
     font-weight: 500;
+    transition: all 0.2s ease;
 }
 .section1 .left button i{
     font-size: 16px;
 }
 .section1 .left button:nth-child(1){
-    background: linear-gradient(to right,var(--dpink), #fd60c6);
-    border: 1px solid transparent;
+    background-image: linear-gradient(to right,var(--dpink), #fd60c6);
+    border: 1px solid  linear-gradient(to right,var(--dpink), #fd60c6);
     color: var(--white);
     transition: all 0.3s ease;
 }
 .section1 .left button:nth-child(1):hover{
-    background: transparent;
-    background-color: var(--white);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.15)), 
+    linear-gradient(to right,var(--dpink), #fd60c6);
 }
 .section1 .left button:nth-child(2){
     background-color: var(--white);
     border: solid 1px var(--mpink);
-    color: var(--brown);
+    color: var(--black);
 }
 .section1 .left button:nth-child(2):hover{
     background-color: rgba(248, 228, 245, 0.1);
     border: 1px solid var(--mpink);
-    color: var(--brown);
+    color: var(--black);
 }
 
 .left span{
@@ -587,19 +607,19 @@ main{
     color: rgba(255, 255, 255, 0.9)
 }
 .section6 .section6-content button{
-    padding: 20px;
+    padding: 15px 20px;
     width: 200px;
     margin-top: 20px;
     background-color: var(--white);
     border: 1px solid var(--mpink);
     font-size: 16px;
     border-radius: 40px;
-    color: var(--brown);
+    color: var(--black);
     font-weight: 500;
     font-family: 'Encode Sans Semi Expanded';
 }
 .section6 .section6-content button i{
-    font-size: 20px;
+    font-size: 16px;
 }
 .section6 .section6-content button:hover{
     background-color: #ffe4f2;

@@ -32,6 +32,11 @@
                     <img class="image active-img" src="images/adult.jpeg" alt="photos">
                     <img class="image" src="images/child.jpeg" alt="photos">
                     <img class="image" src="images/women.jpeg" alt="photos">
+                    <div class="navigation-buttons">
+                        <div class="nav-btn active-nav-btn  "></div>
+                        <div class="nav-btn"></div>
+                        <div class="nav-btn"></div>
+                    </div>
                 </div>
             </div>
         </section>

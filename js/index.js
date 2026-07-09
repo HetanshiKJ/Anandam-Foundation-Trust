@@ -1,12 +1,15 @@
 const heroImages = document.querySelectorAll('.s1-img-container .image');
 const imgContainer = document.querySelector('.s1-img-container');
-console.log(heroImages);
+const navBtn = document.querySelectorAll('.navigation-buttons .nav-btn');
+console.log(navBtn);
 let i = 0;
 
 function imageRotation(){
     heroImages[i].classList.remove('active-img');
+    navBtn[i].classList.remove('active-nav-btn')
     i = (i+1) % heroImages.length;
     heroImages[i].classList.add('active-img');
+    navBtn[i].classList.add('active-nav-btn')
 }
 
 let rotationInterval = setInterval(imageRotation, 5000);

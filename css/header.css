@@ -58,13 +58,18 @@ nav .nav2 a{
 }
 nav button{
     margin-left: 10px;
-    padding: 15px;
+    padding: 10px 15px;
     background-color: var(--dpink);
     color: var(--white);
     font-size: 16px;
     font-weight: 500;
     font-family: 'Encode Sans Semi Expanded';
-    border: 1px solid transparent;
+    border:none;
+    border-radius: 50px;
+}
+nav button:hover{
+    background-image: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.15)), 
+    linear-gradient(to right,var(--dpink), #fd60c6);
     border-radius: 50px;
 }
 nav .mobile-menu{
