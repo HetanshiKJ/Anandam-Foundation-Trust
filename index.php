@@ -651,7 +651,6 @@
                     </div>
                     <button>Donate now <i class="ri-arrow-right-line"></i></button>
                 </div>
-                    
             </div>
             
         </section>
