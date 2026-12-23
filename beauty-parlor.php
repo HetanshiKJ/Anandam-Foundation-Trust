@@ -10,16 +10,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="course.css">
+  <link rel="stylesheet" href="./css/course.css">
 </head>
 <body class="cp-body">
 
   <?php 
-        include '../components/header.html'; 
+        include './components/header.html'; 
   ?>
 
   <main class="cp-page">
-    <img class="cp-banner" src="images/course-banner.jpg" alt="Women learning to stitch on sewing machines">
+    <img class="cp-banner" src="./images/sewing.jpg" alt="Women learning to stitch on sewing machines">
 
     <div class="cp-top">
       <div class="cp-main">
@@ -92,9 +92,9 @@
     </div>
   </main>
 
-  <?php if (file_exists($footer)) { include $footer; } else { ?>
-    <div class="cp-placeholder cp-placeholder--footer">Footer</div>
-  <?php } ?>
+   <?php 
+        include './components/footer.html'; 
+    ?>
 
   <script src="course.js"></script>
 </body>
