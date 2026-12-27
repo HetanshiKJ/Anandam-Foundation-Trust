@@ -1,0 +1,5 @@
+# Uploaded photos only: never list the folder or run a script from it.
+Options -Indexes
+<FilesMatch "(?i)\.(php[0-9]?|phtml|phar|cgi|pl|py)$">
+    Require all denied
+</FilesMatch>

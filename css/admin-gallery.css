@@ -1,0 +1,78 @@
+/* Admin pages. Colours and fonts come from index.css. */
+.admin { color: var(--black); }
+.admin [hidden] { display: none !important; }
+.admin-wrap { max-width: 1000px; margin: auto; padding: 30px 20px 120px; }
+.admin-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.admin-top h1, .panel h2 { font-family: 'fraunces', serif; font-weight: 500; }
+.admin-top h1 { font-size: 30px; }
+.admin-top a { color: var(--brown); text-decoration: none; margin-right: 16px; }
+.panel { background: var(--white); border: 1px solid var(--mpink); border-radius: 20px; padding: 24px; margin-bottom: 24px; box-shadow: 0 10px 20px rgba(146, 31, 102, .06); }
+.panel h2 { font-size: 22px; margin-bottom: 18px; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+.fields label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.fields .wide { grid-column: 1 / -1; }
+.admin input:not([type="checkbox"]), .admin textarea { font: inherit; font-size: 15px; color: var(--black); padding: 10px; border: 1px solid #f0cbe0; border-radius: 8px; width: 100%; }
+.admin textarea { resize: vertical; }
+.admin button { font-family: inherit; font-size: 13px; padding: 8px 14px; border-radius: 40px; border: 1px solid var(--mpink); background: var(--white); color: var(--black); cursor: pointer; }
+.admin button:disabled { opacity: .5; cursor: default; }
+.admin button.primary { background: var(--dpink); border-color: var(--dpink); color: var(--white); font-size: 15px; padding: 11px 22px; }
+.admin button.danger { color: crimson; border-color: #f5c2c7; }
+.form-message { color: crimson; font-size: 14px; margin: 8px 0; min-height: 1em; }
+.muted { color: var(--brown); font-size: 13px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+.picker-title { font-size: 14px; margin-bottom: 6px; }
+.dropzone { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 28px 16px; border: 2px dashed #f0a9d2; border-radius: 14px; background: var(--lpink); cursor: pointer; text-align: center; }
+.dropzone i { font-size: 34px; color: var(--dpink); }
+.dropzone small { color: var(--brown); }
+.dropzone.is-over, .dropzone:focus-within { border-color: var(--dpink); background: var(--mpink); }
+.picker-note { margin: 8px 0; }
+.previews { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
+.previews li { position: relative; font-size: 11px; color: var(--brown); min-width: 0; }
+.previews img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; background: var(--mpink); display: block; }
+.previews .no-preview img { visibility: hidden; }
+.previews span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 3px; }
+.admin .previews button { position: absolute; top: 4px; right: 4px; width: 26px; height: 26px; padding: 0; }
+
+.album-list, .photo-list { list-style: none; display: grid; gap: 16px; }
+.album-list { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.album-list a { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--black); min-width: 0; }
+.album-list img, .no-cover { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; background: var(--lpink); }
+.no-cover { display: grid; place-items: center; font-size: 30px; color: var(--dpink); }
+.album-name { font-weight: 500; overflow-wrap: anywhere; }
+
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 16px; }
+.check { display: flex; align-items: center; gap: 6px; font-size: 14px; }
+.photo-list { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.photo-list li { position: relative; display: flex; flex-direction: column; gap: 8px; border: 1px solid var(--mpink); border-radius: 14px; padding: 10px; }
+.pick { position: relative; display: block; cursor: pointer; }
+.pick img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+.pick input { position: absolute; top: 8px; left: 8px; width: 20px; height: 20px; accent-color: var(--dpink); }
+.cover-badge { display: none; position: absolute; top: 18px; right: 18px; background: var(--dpink); color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 20px; }
+.is-cover .cover-badge { display: block; }
+.flag { font-size: 11px; color: #8a5a00; background: #fff3d6; border-radius: 6px; padding: 3px 8px; align-self: flex-start; }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Floating upload panel */
+.uploads { position: fixed; right: 16px; bottom: 16px; width: min(370px, calc(100vw - 32px)); background: var(--white); border-radius: 16px; box-shadow: 0 10px 40px rgba(60, 10, 40, .28); overflow: hidden; z-index: 20; }
+.uploads header { display: flex; align-items: center; gap: 6px; padding: 10px 12px 10px 16px; background: var(--black); color: #fff; }
+.uploads header strong { flex: 1; font-size: 14px; font-weight: 500; }
+.admin .uploads header button { background: transparent; border: 0; color: #fff; padding: 4px 8px; font-size: 16px; }
+.uploads ul { list-style: none; max-height: min(360px, 50vh); overflow-y: auto; }
+.uploads.is-min ul { display: none; }
+.uploads li { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid var(--mpink); }
+.uploads li img { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; background: var(--mpink); }
+.up-info { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 12px; }
+.up-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.up-info progress { width: 100%; height: 5px; accent-color: var(--dpink); }
+.up-status { color: var(--brown); }
+[data-status="failed"] .up-status { color: crimson; }
+[data-status="done"] .up-status { color: #157347; }
+
+@media (max-width: 600px) {
+    .admin-wrap { padding: 20px 12px 120px; }
+    .panel { padding: 16px; }
+    .fields { grid-template-columns: 1fr; }
+    .photo-list { grid-template-columns: 1fr; }
+    .album-list { grid-template-columns: 1fr 1fr; gap: 10px; }
+}
