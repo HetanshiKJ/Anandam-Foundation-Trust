@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/course.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
 </head>
 <body class="cp-body">
 
@@ -19,12 +20,12 @@
   ?>
 
   <main class="cp-page">
-    <img class="cp-banner" src="./images/sewing.jpg" alt="Women learning to stitch on sewing machines">
+    <img class="cp-banner" src="./images/sewing1.png" alt="Women learning to stitch on sewing machines">
 
     <div class="cp-top">
       <div class="cp-main">
         <div class="cp-intro">
-          <a class="cp-back" href="courses.php"><span aria-hidden="true">&larr;</span> All courses</a>
+          <a class="cp-back" href="index.php#courses"><span aria-hidden="true">&larr;</span> All courses</a>
 
           <div class="cp-category">
             <span class="cp-category__icon" aria-hidden="true">

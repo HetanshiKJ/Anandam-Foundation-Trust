@@ -62,18 +62,16 @@ footer .footer-heading{
     font-weight: 500;
     margin-bottom: 20px;
 }   
-footer .footer2 li{
-    list-style: none;
+footer .footer2 .list{
     display: flex;
     flex-direction: row;
     margin: 10px 0px;
     align-items: center;
-    justify-content: flex-start;
     font-size: 16px;
     color: var(--brown);
     font-weight: 500;
 }
-footer .footer2 li i{
+footer .footer2 .list i{
     font-size: 20px;
     margin-right: 10px;
     color: var(--brown);
@@ -102,6 +100,7 @@ footer a:hover{
     color: var(--brown);
     font-weight: 400;   
     border-top: solid 1px var(--mpink);
+    font-family: "Encode Sans Semi Expanded";
 }
 
 /* RESPONSIVE */

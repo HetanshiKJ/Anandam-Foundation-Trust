@@ -132,3 +132,8 @@
   .cp-join br { display: none; }
   .cp-note { padding: 16px; }
 }
+
+.cp-page { margin-top: 150px; }
+@media (max-width: 600px) {
+  .cp-page { margin-top: 70px; }
+}
